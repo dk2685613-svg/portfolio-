@@ -1,0 +1,4 @@
+[build]
+  base = "devendra-kumar-portfolio"
+  command = "npm install && npm run build"
+  publish = "dist"
